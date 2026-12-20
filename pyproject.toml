@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "url-traps"
+version = "0.1.0"
+description = "Scan Python for URL-handling mistakes that run fine and quietly produce the wrong URL or accept the wrong host"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+url-traps = "url_traps.cli:main"
+
+[tool.setuptools]
+packages = ["url_traps"]
